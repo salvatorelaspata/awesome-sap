@@ -196,6 +196,7 @@ Resources focused on keeping the digital core clean while building upgrade-stabl
 
 - [SAP Cloud Integration – Help Portal](https://help.sap.com/docs/cloud-integration/sap-cloud-integration/sap-cloud-integration) – Official documentation for SAP Cloud Integration, including connectivity, security, and scenario configuration.[web:32]
 - [What Is SAP Cloud Integration?](https://help.sap.com/docs/cloud-integration/sap-cloud-integration/what-is-sap-cloud-integration) – Conceptual overview and benefits of Cloud Integration.[web:35]
+- [sap-official-exchange-rates](https://github.com/AllRates-Today/sap-official-exchange-rates) – Importable iFlows that load official central bank and customs exchange rates into SAP S/4HANA (EXCHANGE_RATE01 IDoc, S/4HANA Cloud OData API_CURRENCYEXCHANGERATE, Market Rates Management upload). Uses the AllRatesToday API (API key required).
 
 > Contributions welcome: ready-to-use iFlow samples, CPI Groovy/JavaScript script collections, integration patterns (saga, pub/sub, bulk load), and monitoring/troubleshooting guides.
 
