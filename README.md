@@ -208,6 +208,7 @@ Resources focused on keeping the digital core clean while building upgrade-stabl
 Connectors for integrating SAP systems with different programming languages and runtimes.
 
 - [ballerinax/sap](https://github.com/ballerina-platform/module-ballerinax-sap) – Official Ballerina connector for SAP S/4HANA.
+- [Cloud ALM by Didro](https://github.com/DidroAI/cloud-alm-mcp-server) – MCP server for querying SAP Cloud ALM requirements, test cases and defects, with explicit approval for changes.
 
 _(Contributions welcome: .NET, Java, Node.js, Python, Go, and other community or official connectors.)_
 
