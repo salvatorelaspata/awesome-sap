@@ -87,7 +87,7 @@ General documentation, learning, and community entry points for the SAP ecosyste
 - [UI5 Tooling](https://ui5.github.io/cli/stable/) – CLI and libraries to develop, build, and deploy SAPUI5/OpenUI5 applications. ([GitHub](https://github.com/UI5/cli))
 - [SAP Business Application Studio (BAS)](https://pages.community.sap.com/topics/business-application-studio) – Cloud-based development environment for SAP Fiori and SAP BTP applications.
 - [SAP Fiori Tools](https://help.sap.com/docs/SAP_FIORI_tools/17d50220bcd848aa854c9c182d65b699/2d8b1cb11f6541e5ab16f05461c64201.html) – Extensions for VS Code and SAP Business Application Studio to accelerate Fiori app development.[web:13]
-- [SAP UI MCP](https://github.com/DidroAI/sap-ui-mcp) – MCP server, CLI and SDK for inspecting and automating SAP Fiori, SAP GUI for HTML and SAP GUI for Windows.
+- [SAP UI MCP](https://github.com/DidroAI/sap-ui-mcp) – MCP server that lets AI agents see and interact with SAP Fiori, SAP GUI for Windows, SAP GUI for HTML (Web GUI), and Web Dynpro ABAP screens.
 - [SAP Web IDE Personal Edition](https://help.sap.com/docs/help/825270ffffe74d9f988a0f0066ad59f0/5b8bca3147ee4dfd99be8aaf6bd4f421.html) – Legacy local edition of SAP Web IDE.
 
   > SAP Web IDE is deprecated on SAP BTP; consider SAP Business Application Studio and SAP Fiori tools instead.
