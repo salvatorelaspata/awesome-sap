@@ -25,6 +25,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [SAP BTP](#sap-btp)
 - [SAP CPI / Integration](#sap-cpi--integration)
 - [SAP Connectors](#sap-connectors)
+- [SAP HANA, BW & Analytics](#sap-hana-bw--analytics)
 - [License](#license)
 
 ---
@@ -210,6 +211,16 @@ Connectors for integrating SAP systems with different programming languages and 
 - [ballerinax/sap](https://github.com/ballerina-platform/module-ballerinax-sap) – Official Ballerina connector for SAP S/4HANA.
 
 _(Contributions welcome: .NET, Java, Node.js, Python, Go, and other community or official connectors.)_
+
+---
+
+## SAP HANA, BW & Analytics
+
+**[`^ back to top ^`](#table-of-contents)**
+
+### Migration Tools
+
+- [sap-calcview-to-dbt](https://github.com/jinya-tonai/sap-calcview-to-dbt) – Claude Code skill that converts SAP HANA graphical calculation views (.hdbcalculationview XML) into an inventory with column-level lineage, Snowflake SQL, and a dbt project for SAP BW/HANA to Snowflake migration.
 
 ---
 
