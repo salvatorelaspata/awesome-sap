@@ -208,6 +208,8 @@ Resources focused on keeping the digital core clean while building upgrade-stabl
 Connectors for integrating SAP systems with different programming languages and runtimes.
 
 - [ballerinax/sap](https://github.com/ballerina-platform/module-ballerinax-sap) – Official Ballerina connector for SAP S/4HANA.
+- [kodenova/sap-b1-mcp](https://github.com/kodenova/sap-b1-mcp) – Read-only Model Context Protocol (MCP) server for SAP Business One (Node.js/TypeScript, MIT). Lets AI assistants query Service Layer data such as business partners, items, orders and invoices.
+- [kodenova/sap-b1-addon-starter](https://github.com/kodenova/sap-b1-addon-starter) – Free SAP Business One add-on starter in C# (UI API + DI API, MIT): menu, events, UDT/UDF setup and a sample form.
 
 _(Contributions welcome: .NET, Java, Node.js, Python, Go, and other community or official connectors.)_
 
