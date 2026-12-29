@@ -25,6 +25,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [SAP BTP](#sap-btp)
 - [SAP CPI / Integration](#sap-cpi--integration)
 - [SAP Connectors](#sap-connectors)
+- [SAP BASIS & Security](#sap-basis--security)
 - [License](#license)
 
 ---
@@ -161,6 +162,21 @@ Resources focused on keeping the digital core clean while building upgrade-stabl
 - [How to Build Side-by-Side Extensions for SAP S/4HANA Public Cloud](https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-build-side-by-side-extensions-for-sap-s-4hana-public-cloud-with-sap-btp-abap-environment/ba-p/14011065) – Practical guide to side-by-side extensions with SAP BTP ABAP Environment and S/4HANA cloud trial.[web:49]
 
 > Contributions welcome: opinionated reference architectures combining RAP (on-stack), CAP (side-by-side), Integration Suite, and event-driven patterns for a clean core landscape.
+
+---
+
+
+
+## SAP BASIS & Security
+
+**[`^ back to top ^`](#table-of-contents)**
+
+Offline, open-source tools for SAP BASIS operations and security analysis. All MIT licensed.
+
+- [sap-basis-evidence-kit](https://github.com/Ajayprakashk7/sap-basis-evidence-kit) - Offline BASIS health evidence reports from ALV exports (MIT).
+- [sap-import-guard](https://github.com/Ajayprakashk7/sap-import-guard) - Transport overtaker and downgrade pre-import analyzer (MIT).
+- [sap-sod-open](https://github.com/Ajayprakashk7/sap-sod-open) - Offline segregation-of-duties (SoD) analyzer (MIT).
+- [sap-patch-guard](https://github.com/Ajayprakashk7/sap-patch-guard) - SAP Security Patch Day applicability tracker (MIT).
 
 ---
 
