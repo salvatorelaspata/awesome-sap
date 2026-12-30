@@ -202,6 +202,12 @@ Resources focused on keeping the digital core clean while building upgrade-stabl
 
 ---
 
+
+## SAP Operations & Security Tools
+
+- [sap-note-workbench](https://github.com/Ajayprakashk7/sap-note-workbench) - Offline SAP Note implementation workbench for bulk note funnels: compatibility matrix, waves, manual activities register and go/no-go evidence.
+- [sap-trust-graph](https://github.com/Ajayprakashk7/sap-trust-graph) - Offline SAP trust exposure graph mapping RFC, gateway and ICF reachability and blast radius from exports; never connects to a live system.
+
 ## SAP Connectors
 
 **[`^ back to top ^`](#table-of-contents)**
