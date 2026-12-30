@@ -22,10 +22,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [SAP Fiori & UI5](#sap-fiori--ui5)
 - [SAP S/4HANA](#sap-s4hana)
 - [Clean Core & Extensibility](#clean-core--extensibility)
+- [SAP BASIS & Security](#sap-basis--security)
 - [SAP BTP](#sap-btp)
 - [SAP CPI / Integration](#sap-cpi--integration)
 - [SAP Connectors](#sap-connectors)
-- [SAP BASIS & Security](#sap-basis--security)
 - [License](#license)
 
 ---
